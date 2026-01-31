@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "yangs-electricity",
+	"version": "${version}",
+	"name": "Yang's Electricity",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/yangs-electricity/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yang.electricity.YangsElectricity"
+		],
+		"fabric-datagen": [
+			"com.yang.electricity.YangsElectricityDataGenerator"
+		]
+	},
+	"mixins": [
+		"yangs-electricity.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
